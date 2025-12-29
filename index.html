@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediSmart | AI-Powered Hospital System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Views will be dynamically injected here -->
+    </div>
+
+    <!-- Templates for Views -->
+    <template id="login-template">
+        <div class="login-container">
+            <div class="login-card glass-panel">
+                <div class="brand-header">
+                    <div class="logo-icon">🏥</div>
+                    <h1>MediSmart <span class="badge">AI</span></h1>
+                    <p>Select your identity to access the portal</p>
+                </div>
+                <div class="role-grid">
+                    <button class="role-card" onclick="app.login('patient')">
+                        <div class="role-icon">👤</div>
+                        <h3>Patient</h3>
+                        <p>Access records & chat</p>
+                    </button>
+                    <button class="role-card" onclick="app.login('doctor')">
+                        <div class="role-icon">🩺</div>
+                        <h3>Doctor</h3>
+                        <p>Manage patients</p>
+                    </button>
+                    <button class="role-card" onclick="app.login('admin')">
+                        <div class="role-icon">🛡️</div>
+                        <h3>Admin</h3>
+                        <p>Hospital oversight</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="rag_system.js"></script>
+    <script src="app.js"></script>
+    <script src="tests.js"></script>
+</body>
+
+</html>
